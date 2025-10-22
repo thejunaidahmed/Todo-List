@@ -1,0 +1,58 @@
+header{
+  width: 100%;
+  height: 15vh;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  background-color: cadetblue;
+  color: white;
+}
+
+header ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.footer{
+  width: 100%;
+  height: 15vh;
+  background-color: cadetblue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.home{
+  width: 100%;
+  height: 70vh;
+  background-color: rgb(171, 237, 240);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about {
+  width: 100%;
+  height: 70vh;
+  background-color: rgb(133, 241, 228);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact {
+  width: 100%;
+  height: 70vh;
+  background-color: rgb(131, 211, 248);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+header ul li a{
+  color: white;
+  text-decoration: none;
+}
+header ul li a.active {
+  color: yellow;
+}

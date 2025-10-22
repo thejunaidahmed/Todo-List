@@ -1,0 +1,114 @@
+h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 15vh;
+    background-color: #f1c40f;
+    font-size: 3rem;
+    font-family: 'Segoe UI', sans-serif;
+    color: #2c3e50;
+    gap: 10px;
+}
+
+.logo-icon {
+    font-size: 2.5rem;
+    color: #27ae60;
+    animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(-5px);
+    }
+}
+body{
+    background-color: rgb(41, 41, 41);
+}
+form{
+    display: flex;
+    margin: auto;
+    width: 60%;
+    gap: 5px;
+    margin-top: 20px;
+}
+form input{
+    height: 40px;
+    flex-basis: 80%;
+    border: none;
+    border-radius: 10px;
+    padding: 0 10px;
+    font-size: 1.1rem;
+}
+form button{
+    flex-basis: 20%;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 10px;
+}
+form button:hover{
+    background-color: darkgreen;
+    transition: 0.3s;
+    transform: scale(1.03);
+}
+.list{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 50px;
+}
+.list ul{
+    list-style: none;
+    padding: 0;
+    width: 60%;
+}
+.list ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: white;
+    padding: 5px;
+    margin-bottom: 10px;
+    border-radius: 10px; 
+}
+.delete{
+    cursor: pointer;
+    color: red;
+    font-size: 30px;
+    font-weight: bold;
+    margin-right: 10px;
+    transition: 0.3s;
+    width: 35px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.delete:hover{
+    color: darkred;
+    transform: scale(1.03);
+    background-color: #c9c9c9;
+    border-radius: 50%;
+}
+.index {
+    background-color: #2e2e2e;
+    color: #f1c40f;
+    border: 1px solid #f1c40f;
+    font-size: 1rem;
+    padding: 4px 10px;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.task-text {
+    font-size: 1.1rem; 
+}
